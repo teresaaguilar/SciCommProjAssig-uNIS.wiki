@@ -10,3 +10,4 @@
 
 6. Model validation: they used cross-validation tests to estimate the accuracy of the predictive models.
 
+![1](https://github.com/teresaaguilar/SciCommProjAssig-uNIS/assets/132349062/557b0347-57bf-4fcf-abf5-2d64010e01c7)
